@@ -21,7 +21,7 @@ app.use('/records', recordRoutes);
 app.use('/dashboard', dashboardRoutes);
 
 app.use((req, res) => {
-  res.status(404).json({ message: 'Not found' });
+  res.send("Finance Dashboard API is running. Please use the correct endpoints.");
 });
 
 app.use(errorHandler);
